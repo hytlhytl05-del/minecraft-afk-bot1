@@ -2,12 +2,11 @@
 {
   "name": "minecraft-afk-bot",
   "version": "1.0.0",
-  "description": "Minecraft AFK bot",
   "main": "bot.js",
   "scripts": {
     "start": "node bot.js"
   },
   "dependencies": {
-    "mineflayer": "^4.31.0"
+    "@wp2508/mineflayer": "4.42.10"
   }
 }
