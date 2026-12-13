@@ -1,5 +1,5 @@
 
-const mineflayer = require('mineflayer');
+const mineflayer = require('@wp2508/mineflayer');
 
 function startBot() {
   const bot = mineflayer.createBot({
